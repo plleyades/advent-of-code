@@ -4,7 +4,7 @@ with open ("input.txt", "r") as file:
 
 #map colours to positions
 
- colours = {
+colours = {
     "r": 0,
     "o": 1,
     "y": 2,
